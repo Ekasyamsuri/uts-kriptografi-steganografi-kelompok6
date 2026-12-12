@@ -1,0 +1,10 @@
+# Abaikan file materi kuliah & template luar proyek
+KS Sesi*
+Presentasi_UTS_PLSQL_Sesi2.pptx
+UTS_Kriptografi_IF502-IF506_Ganjil2026-2027_Kelompok*
+
+# Python cache & env
+__pycache__/
+*.pyc
+.env
+.venv/

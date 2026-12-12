@@ -1,0 +1,11 @@
+=== DATA DUMMY LAYANAN KAMPUS ===
+Kelompok 6 Kripto - Stego
+Anggota:
+1. Eka Syamsuri Nasution | IF504 | 250401010106
+2. Ahmad Vije Ahsan | IF504 | 250401010099
+3. Septiambodo Haryo Wratsongko | IF504 | 250401010207
+
+--- Contoh Data Nilai & Dokumen Dummy ---
+Mata Kuliah : Kriptografi dan Steganografi
+Semester    : Ganjil 2026/2027
+Status      : Lulus (Nilai Dummy: A)
